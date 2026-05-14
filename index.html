@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мария Литвинова — Operations & Quality Specialist</title>
+<meta name="description" content="Operations & Quality Specialist · 5+ лет · high-load digital · KPI · AI-автоматизация">
+<meta property="og:title" content="Мария Литвинова — Operations & Quality Specialist">
+<meta property="og:description" content="5+ лет в digital. 250+ клиентов. AI-автоматизация процессов.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Литвинова Мария Сергеевна","jobTitle":"Operations & Quality Specialist","telephone":"+79853173643","email":"mari.litvinova.01@bk.ru","address":{"@type":"PostalAddress","addressLocality":"Москва","addressCountry":"RU"}}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Tenor+Sans&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ink:      #0e0c0a;
+  --ink2:     #1a1714;
+  --ink3:     #252019;
+  --cream:    #f5f0e8;
+  --cream2:   #ede8de;
+  --cream3:   #e2dbcf;
+  --gold:     #c9a84c;
+  --gold2:    #e8c96a;
+  --gold3:    #a8893a;
+  --gold-dim: rgba(201,168,76,0.12);
+  --gold-glow:rgba(201,168,76,0.06);
+  --text:     #f0ebe0;
+  --text2:    #9e9488;
+  --text3:    #6b6359;
+  --line:     rgba(201,168,76,0.18);
+  --line2:    rgba(240,235,224,0.07);
+  --r:        4px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: var(--ink);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* ── CUSTOM CURSOR ── */
+.cursor {
+  position: fixed;
+  width: 8px; height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s, width 0.3s, height 0.3s, opacity 0.3s;
+  mix-blend-mode: screen;
+}
+.cursor-ring {
+  position: fixed;
+  width: 32px; height: 32px;
+  border: 1px solid rgba(201,168,76,0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  transition: transform 0.15s ease, width 0.3s, height 0.3s, opacity 0.3s;
+}
+body:hover .cursor { opacity: 1; }
+
+/* ── GRAIN OVERLAY ── */
+body::after {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23g)' opacity='0.055'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 9000; opacity: 0.6;
+}
+
+/* ── NAVIGATION ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 4rem; height: 72px;
+  background: rgba(14,12,10,0.75);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--line2);
+}
+
+.nav-wordmark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.nav-wordmark em {
+  font-style: normal;
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex; gap: 2.5rem; list-style: none;
+}
+.nav-links a {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text2);
+  text-decoration: none;
+  transition: color 0.3s;
+  position: relative;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute; bottom: -4px; left: 0; right: 0;
+  height: 1px; background: var(--gold);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.35s ease;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--gold); }
+.nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
+
+.nav-pdf {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--gold);
+  border: none;
+  padding: 0.5rem 1.2rem;
+  cursor: none;
+  transition: background 0.3s, transform 0.2s;
+}
+.nav-pdf:hover { background: var(--gold2); transform: translateY(-1px); }
+
+/* ── DIVIDER ── */
+.divider {
+  width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line), var(--gold), var(--line), transparent);
+  margin: 0;
+}
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0 4rem;
+  padding-top: 72px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-left {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 6rem 4rem 6rem 0;
+  position: relative; z-index: 2;
+}
+
+.hero-status {
+  display: flex; align-items: center; gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+.status-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 8px #4ade80;
+  animation: breathe 2.5s ease-in-out infinite;
+}
+@keyframes breathe {
+  0%,100% { opacity:1; transform:scale(1); }
+  50% { opacity:0.5; transform:scale(0.7); }
+}
+.status-text {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text3);
+}
+
+.hero-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin-bottom: 0.15em;
+}
+.hero-name .last {
+  font-style: italic;
+  color: var(--gold);
+  display: block;
+}
+
+.hero-title-line {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text3);
+  margin: 2.5rem 0;
+  display: flex; align-items: center; gap: 1rem;
+}
+.hero-title-line::before {
+  content: ''; display: block;
+  width: 40px; height: 1px; background: var(--gold);
+}
+
+.hero-desc {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--text2);
+  line-height: 1.85;
+  max-width: 460px;
+  margin-bottom: 3rem;
+}
+.hero-desc strong { color: var(--text); font-weight: 400; }
+
+.hero-actions {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+}
+
+.btn-gold {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  background: var(--gold);
+  color: var(--ink);
+  border: none; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  cursor: none;
+  transition: all 0.3s;
+}
+.btn-gold:hover { background: var(--gold2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.25); }
+
+.btn-ghost {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  background: transparent;
+  color: var(--text2);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  cursor: none;
+  transition: all 0.3s;
+}
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+/* HERO RIGHT */
+.hero-right {
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 6rem 0 4rem;
+  border-left: 1px solid var(--line2);
+  padding-left: 4rem;
+  position: relative; z-index: 2;
+}
+
+.hero-metrics {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; border: 1px solid var(--line2); margin-bottom: 3rem;
+}
+
+.metric {
+  padding: 2.5rem 2rem;
+  border-right: 1px solid var(--line2);
+  border-bottom: 1px solid var(--line2);
+  position: relative; overflow: hidden;
+  transition: background 0.4s;
+}
+.metric:hover { background: var(--gold-glow); }
+.metric:nth-child(2), .metric:nth-child(4) { border-right: none; }
+.metric:nth-child(3), .metric:nth-child(4) { border-bottom: none; }
+
+.metric-val {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.2rem;
+  font-weight: 300;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+}
+.metric-val sup {
+  font-size: 1.2rem;
+  color: var(--gold);
+  vertical-align: super;
+}
+.metric-label {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text3);
+}
+.metric-accent {
+  position: absolute; bottom: 0; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.metric:hover .metric-accent { transform: scaleX(1); }
+
+.hero-contact-strip {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.contact-row {
+  display: flex; align-items: center; gap: 1rem;
+  font-size: 0.8rem; color: var(--text2); font-weight: 300;
+}
+.contact-row a { color: var(--text2); text-decoration: none; transition: color 0.3s; }
+.contact-row a:hover { color: var(--gold); }
+.contact-row-icon {
+  width: 28px; height: 28px;
+  border: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; color: var(--gold);
+}
+
+/* HERO BG */
+.hero-bg-text {
+  position: absolute;
+  bottom: -2rem; right: -1rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18rem;
+  font-weight: 300;
+  font-style: italic;
+  color: rgba(201,168,76,0.025);
+  line-height: 1;
+  pointer-events: none; user-select: none;
+  white-space: nowrap;
+}
+
+/* ── SECTION WRAPPER ── */
+.section-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 7rem 4rem;
+}
+
+.section-header {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-bottom: 5rem; padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line2);
+}
+.section-index {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+}
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+.section-sub {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text3);
+}
+
+/* ── ABOUT ── */
+.about-layout {
+  display: grid;
+  grid-template-columns: 5fr 4fr;
+  gap: 5rem; align-items: start;
+}
+.about-body {
+  font-size: 1.05rem; font-weight: 300;
+  color: var(--text2); line-height: 1.9;
+}
+.about-body p { margin-bottom: 1.5rem; }
+.about-body strong { color: var(--text); font-weight: 400; }
+.about-body em { color: var(--gold); font-style: italic; font-family: 'Cormorant Garamond', serif; font-size: 1.15em; }
+
+.about-pillars { display: flex; flex-direction: column; gap: 0; }
+.pillar {
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--line2);
+  display: flex; gap: 1.5rem; align-items: flex-start;
+  transition: all 0.3s;
+  position: relative;
+}
+.pillar::before {
+  content: '';
+  position: absolute; left: -1.5rem; top: 0; bottom: 0;
+  width: 1px; background: var(--gold);
+  transform: scaleY(0); transform-origin: top;
+  transition: transform 0.4s ease;
+}
+.pillar:hover::before { transform: scaleY(1); }
+.pillar-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem; color: var(--gold);
+  font-style: italic; flex-shrink: 0;
+  padding-top: 0.1rem;
+}
+.pillar-title {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.68rem; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--text);
+  margin-bottom: 0.4rem;
+}
+.pillar-desc { font-size: 0.82rem; color: var(--text3); line-height: 1.6; font-weight: 300; }
+
+/* ── SKILLS ── */
+.skills-layout {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 0; border: 1px solid var(--line2);
+}
+.skill-col {
+  padding: 2.5rem 2rem;
+  border-right: 1px solid var(--line2);
+  transition: background 0.4s;
+}
+.skill-col:last-child { border-right: none; }
+.skill-col:hover { background: var(--gold-glow); }
+.skill-col-head {
+  display: flex; flex-direction: column; gap: 0.3rem;
+  margin-bottom: 2rem; padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line2);
+}
+.skill-col-icon { font-size: 1.1rem; margin-bottom: 0.3rem; }
+.skill-col-label {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.6rem; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold);
+}
+.skill-items { display: flex; flex-direction: column; gap: 0.6rem; }
+.skill-item {
+  font-size: 0.8rem; color: var(--text2); font-weight: 300;
+  display: flex; align-items: center; gap: 0.6rem;
+  line-height: 1.4;
+}
+.skill-item::before {
+  content: '—'; color: var(--gold3); font-size: 0.65rem; flex-shrink: 0;
+}
+
+/* ── EXPERIENCE ── */
+.exp-list { display: flex; flex-direction: column; gap: 0; }
+.exp-entry {
+  display: grid; grid-template-columns: 220px 1fr;
+  gap: 4rem;
+  padding: 3.5rem 0;
+  border-bottom: 1px solid var(--line2);
+  position: relative; overflow: hidden;
+}
+.exp-entry::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s ease;
+}
+.exp-entry:hover::before { transform: scaleX(1); }
+
+.exp-meta { position: sticky; top: 8rem; height: fit-content; }
+.exp-period {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.6rem; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 0.6rem;
+}
+.exp-company {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem; font-weight: 400;
+  color: var(--text); line-height: 1.2;
+  margin-bottom: 0.4rem;
+}
+.exp-role {
+  font-size: 0.75rem; color: var(--text3);
+  font-weight: 300; line-height: 1.4;
+}
+.exp-badge {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--line);
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.55rem; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--text3);
+}
+
+.exp-content { padding-top: 0.25rem; }
+.exp-content ul { list-style: none; display: flex; flex-direction: column; gap: 0.9rem; }
+.exp-content li {
+  font-size: 0.88rem; font-weight: 300;
+  color: var(--text2); line-height: 1.65;
+  display: flex; gap: 1rem;
+}
+.exp-content li span.num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.7rem; color: var(--gold);
+  flex-shrink: 0; padding-top: 0.25rem;
+  width: 1.2em;
+}
+.exp-tools-wrap {
+  margin-top: 2rem; padding-top: 1.5rem;
+  border-top: 1px solid var(--line2);
+  display: flex; flex-wrap: wrap; gap: 0.4rem;
+}
+.tool-chip {
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--line);
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.58rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--text3);
+  transition: all 0.25s;
+}
+.tool-chip:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ── CASES ── */
+.cases-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; border: 1px solid var(--line2); }
+.case-card {
+  padding: 3rem 2.5rem;
+  border-right: 1px solid var(--line2);
+  display: flex; flex-direction: column; gap: 2rem;
+  transition: background 0.4s; position: relative; overflow: hidden;
+}
+.case-card:last-child { border-right: none; }
+.case-card:hover { background: var(--gold-glow); }
+.case-card::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--gold2), transparent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s ease;
+}
+.case-card:hover::after { transform: scaleX(1); }
+
+.case-n {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 4.5rem; font-weight: 300; font-style: italic;
+  color: rgba(201,168,76,0.15); line-height: 1;
+  margin-bottom: -1rem;
+}
+.case-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem; font-weight: 400;
+  color: var(--text); line-height: 1.3;
+}
+
+.case-section { display: flex; flex-direction: column; gap: 0.35rem; }
+.case-section-label {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.55rem; letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.case-section-text { font-size: 0.8rem; color: var(--text2); font-weight: 300; line-height: 1.6; }
+
+.case-result-box {
+  padding: 1.25rem; margin-top: auto;
+  background: var(--gold-dim);
+  border: 1px solid rgba(201,168,76,0.2);
+}
+.case-result-label {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.55rem; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+.case-result-text { font-size: 0.8rem; color: var(--gold2); font-weight: 400; line-height: 1.5; }
+
+/* ── EDUCATION ── */
+.edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line2); }
+.edu-card {
+  padding: 2.5rem;
+  border-right: 1px solid var(--line2);
+  border-bottom: 1px solid var(--line2);
+  transition: background 0.4s;
+  display: flex; gap: 1.5rem;
+}
+.edu-card:hover { background: var(--gold-glow); }
+.edu-card:nth-child(2n) { border-right: none; }
+.edu-card:nth-last-child(-n+2) { border-bottom: none; }
+.edu-year-col {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.8rem; color: var(--gold); font-style: italic;
+  flex-shrink: 0; padding-top: 0.1rem;
+}
+.edu-inst {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem; color: var(--text);
+  margin-bottom: 0.3rem; line-height: 1.3;
+}
+.edu-spec { font-size: 0.78rem; color: var(--text3); font-weight: 300; }
+
+/* ── CONTACT ── */
+#contact-section {
+  background: var(--ink2);
+  border-top: 1px solid var(--line2);
+}
+.contact-inner {
+  max-width: 1200px; margin: 0 auto; padding: 8rem 4rem;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8rem; align-items: center;
+}
+.contact-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 300; line-height: 1.1;
+  color: var(--text);
+}
+.contact-headline em { font-style: italic; color: var(--gold); }
+.contact-sub-text {
+  font-size: 0.9rem; color: var(--text2); font-weight: 300;
+  margin-top: 1.5rem; line-height: 1.8; max-width: 380px;
+}
+.contact-links-list {
+  display: flex; flex-direction: column; gap: 0; list-style: none;
+}
+.contact-link-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line2);
+  text-decoration: none;
+  color: var(--text2); font-size: 0.88rem; font-weight: 300;
+  transition: all 0.3s; position: relative; overflow: hidden;
+}
+.contact-link-item::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 2px; background: var(--gold);
+  transform: scaleY(0); transition: transform 0.3s;
+}
+.contact-link-item:hover { color: var(--text); padding-left: 1rem; }
+.contact-link-item:hover::before { transform: scaleY(1); }
+.contact-link-label {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.6rem; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 0.2rem;
+}
+.contact-arrow {
+  color: var(--gold); transition: transform 0.3s;
+}
+.contact-link-item:hover .contact-arrow { transform: translateX(4px); }
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid var(--line2);
+  padding: 2rem 4rem;
+  display: flex; align-items: center; justify-content: space-between;
+  position: relative; z-index: 1;
+}
+.footer-copy {
+  font-family: 'Tenor Sans', sans-serif;
+  font-size: 0.58rem; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--text3);
+}
+.footer-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem; color: var(--gold); font-style: italic;
+}
+
+/* ── FADE ANIMATIONS ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(.25,.46,.45,.94), transform 0.8s cubic-bezier(.25,.46,.45,.94);
+}
+.reveal.up { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* ── SCROLL PROGRESS ── */
+.progress-bar {
+  position: fixed; top: 0; left: 0;
+  height: 2px; background: linear-gradient(90deg, var(--gold3), var(--gold), var(--gold2));
+  z-index: 9999; transform-origin: left; transform: scaleX(0);
+  box-shadow: 0 0 8px var(--gold);
+}
+
+/* ── PRINT ── */
+@media print {
+  nav, .cursor, .cursor-ring, .progress-bar, body::after { display: none !important; }
+  body { background: white !important; color: #111 !important; font-size: 11px; cursor: default; }
+  * { transition: none !important; animation: none !important; }
+  .hero-bg-text { display: none; }
+  #hero { grid-template-columns: 1fr; padding: 1rem; }
+  .hero-right { border-left: none; padding-left: 0; }
+  .section-wrap, .contact-inner { padding: 1.5rem 0; }
+  .about-layout, .contact-inner { grid-template-columns: 1fr; }
+  .cases-grid, .skills-layout { grid-template-columns: 1fr 1fr; }
+  .exp-entry { grid-template-columns: 160px 1fr; gap: 2rem; }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 960px) {
+  nav { padding: 0 2rem; }
+  .nav-links { display: none; }
+  #hero { grid-template-columns: 1fr; padding: 2rem; padding-top: 100px; }
+  .hero-left { padding: 3rem 0; }
+  .hero-right { border-left: none; padding-left: 0; padding-top: 2rem; }
+  .hero-metrics { grid-template-columns: 1fr 1fr; }
+  .section-wrap { padding: 4rem 2rem; }
+  .about-layout { grid-template-columns: 1fr; gap: 3rem; }
+  .skills-layout { grid-template-columns: 1fr 1fr; }
+  .skill-col:nth-child(2) { border-right: none; }
+  .skill-col:nth-child(3) { border-top: 1px solid var(--line2); }
+  .skill-col:nth-child(4) { border-top: 1px solid var(--line2); border-right: none; }
+  .exp-entry { grid-template-columns: 1fr; gap: 1.5rem; }
+  .exp-meta { position: static; }
+  .cases-grid { grid-template-columns: 1fr; }
+  .case-card { border-right: none; border-bottom: 1px solid var(--line2); }
+  .case-card:last-child { border-bottom: none; }
+  .edu-grid { grid-template-columns: 1fr; }
+  .edu-card:nth-child(2n) { border-right: none; border-right: none; }
+  .edu-card { border-right: none !important; }
+  .contact-inner { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 2rem; }
+  footer { padding: 1.5rem 2rem; }
+  .section-header { flex-direction: column; gap: 0.5rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-wordmark">М<em>.</em> Литвинова</div>
+  <ul class="nav-links">
+    <li><a href="#about">Профиль</a></li>
+    <li><a href="#skills">Навыки</a></li>
+    <li><a href="#experience">Опыт</a></li>
+    <li><a href="#cases">Кейсы</a></li>
+    <li><a href="#education">Образование</a></li>
+  </ul>
+  <button class="nav-pdf" onclick="window.print()">↓ Сохранить PDF</button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-text">ML</div>
+
+  <div class="hero-left">
+    <div class="hero-status">
+      <div class="status-dot"></div>
+      <span class="status-text">Открыта к предложениям · Москва</span>
+    </div>
+
+    <h1 class="hero-name">
+      Мария
+      <span class="last">Литвинова</span>
+    </h1>
+
+    <div class="hero-title-line">Operations &amp; Quality Specialist</div>
+
+    <p class="hero-desc">
+      Выстраиваю <strong>операционные процессы</strong>, которые масштабируются без потери качества. 
+      5+ лет в high-load digital-среде: от контроля KPI до <em>AI-автоматизации</em> рабочих потоков.
+    </p>
+
+    <div class="hero-actions">
+      <button class="btn-gold" onclick="window.print()">
+        <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Скачать резюме
+      </button>
+      <a href="#contact-section" class="btn-ghost">Написать →</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-metrics">
+      <div class="metric">
+        <div class="metric-val">5<sup>+</sup></div>
+        <div class="metric-label">Лет в digital</div>
+        <div class="metric-accent"></div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">250<sup>+</sup></div>
+        <div class="metric-label">Клиентов / проект</div>
+        <div class="metric-accent"></div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">5</div>
+        <div class="metric-label">Проектов одновременно</div>
+        <div class="metric-accent"></div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">70<sup>+</sup></div>
+        <div class="metric-label">Диалогов в день</div>
+        <div class="metric-accent"></div>
+      </div>
+    </div>
+
+    <div class="hero-contact-strip">
+      <div class="contact-row">
+        <div class="contact-row-icon">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8-1.7 8.02c-.13.6-.47.75-.96.47l-2.65-1.95-1.28 1.23c-.14.14-.26.26-.54.26l.19-2.73 4.93-4.45c.21-.19-.05-.3-.33-.11L7.38 14.4l-2.61-.82c-.57-.18-.58-.57.12-.84l10.22-3.94c.47-.17.88.12.53.9z"/></svg>
+        </div>
+        <a href="https://t.me/Marilitvinova11" target="_blank">@Marilitvinova11</a>
+      </div>
+      <div class="contact-row">
+        <div class="contact-row-icon">
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.36 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <a href="tel:+79853173643">+7 (985) 317-36-43</a>
+      </div>
+      <div class="contact-row">
+        <div class="contact-row-icon">
+          <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </div>
+        <a href="mailto:mari.litvinova.01@bk.ru">mari.litvinova.01@bk.ru</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-index">01 —</div>
+        <h2 class="section-title">Профессиональный профиль</h2>
+      </div>
+      <div class="section-sub">About</div>
+    </div>
+
+    <div class="about-layout">
+      <div class="about-body reveal">
+        <p>Специализируюсь на <strong>операционных процессах и контроле качества</strong> в высоконагруженных digital-командах. За 5+ лет в образовательном digital-сегменте выработала системный подход к управлению процессами: от первичного аудита до внедрения работающих стандартов.</p>
+        <p>Умею превращать <em>хаотичные рабочие потоки</em> в прозрачные, управляемые системы — с понятными метриками, чёткими SLA и встроенными точками контроля. Параллельный опыт в продажах даёт полное понимание клиентского цикла с обеих сторон.</p>
+        <p>Активно интегрирую <strong>AI-инструменты</strong> (Claude, ChatGPT) в ежедневные операционные задачи — анализ данных, подготовка отчётов, оптимизация коммуникации команды.</p>
+      </div>
+
+      <div class="about-pillars reveal reveal-delay-2">
+        <div class="pillar">
+          <div class="pillar-num">i</div>
+          <div>
+            <div class="pillar-title">Операционная эффективность</div>
+            <div class="pillar-desc">SOP, чек-листы, регламенты — всё, что делает работу команды предсказуемой и масштабируемой без потери скорости.</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-num">ii</div>
+          <div>
+            <div class="pillar-title">Quality Control</div>
+            <div class="pillar-desc">Разработка стандартов оценки, регулярные QC-разборы, системный feedback менеджерам с измеримым влиянием на конверсию.</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-num">iii</div>
+          <div>
+            <div class="pillar-title">Analytics & KPI</div>
+            <div class="pillar-desc">Ведение отчётности, анализ воронок и конверсий, контроль выполнения планов — превращаю данные в управленческие решения.</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-num">iv</div>
+          <div>
+            <div class="pillar-title">AI-автоматизация</div>
+            <div class="pillar-desc">Интеграция AI в операционные задачи: сокращение рутины, ускорение отчётности, повышение качества коммуникации.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-index">02 —</div>
+        <h2 class="section-title">Компетенции и инструменты</h2>
+      </div>
+      <div class="section-sub">Skills</div>
+    </div>
+
+    <div class="skills-layout reveal">
+      <div class="skill-col">
+        <div class="skill-col-head">
+          <div class="skill-col-icon">⚙️</div>
+          <div class="skill-col-label">Operations & QC</div>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">Контроль качества коммуникации</div>
+          <div class="skill-item">SOP & стандарты оценки</div>
+          <div class="skill-item">KPI / SLA / воронки</div>
+          <div class="skill-item">Операционная поддержка</div>
+          <div class="skill-item">Адаптация и обучение</div>
+          <div class="skill-item">Координация команды</div>
+        </div>
+      </div>
+
+      <div class="skill-col">
+        <div class="skill-col-head">
+          <div class="skill-col-icon">📊</div>
+          <div class="skill-col-label">Analytics & CRM</div>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">AmoCRM</div>
+          <div class="skill-item">Google Sheets</div>
+          <div class="skill-item">Excel</div>
+          <div class="skill-item">Анализ конверсий</div>
+          <div class="skill-item">Воронки продаж</div>
+          <div class="skill-item">Управленческая отчётность</div>
+        </div>
+      </div>
+
+      <div class="skill-col">
+        <div class="skill-col-head">
+          <div class="skill-col-icon">🤖</div>
+          <div class="skill-col-label">AI & Automation</div>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">Claude (claude.ai)</div>
+          <div class="skill-item">ChatGPT</div>
+          <div class="skill-item">Prompt Engineering</div>
+          <div class="skill-item">AI-автоматизация задач</div>
+          <div class="skill-item">Digital-коммуникация</div>
+          <div class="skill-item">Оптимизация процессов</div>
+        </div>
+      </div>
+
+      <div class="skill-col">
+        <div class="skill-col-head">
+          <div class="skill-col-icon">🎨</div>
+          <div class="skill-col-label">Design & Tools</div>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">Figma</div>
+          <div class="skill-item">Photoshop</div>
+          <div class="skill-item">Canva</div>
+          <div class="skill-item">PowerPoint / Word</div>
+          <div class="skill-item">Многозадачность</div>
+          <div class="skill-item">Деловая переписка</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-index">03 —</div>
+        <h2 class="section-title">Опыт работы</h2>
+      </div>
+      <div class="section-sub">5 лет 5 месяцев</div>
+    </div>
+
+    <div class="exp-list">
+      <div class="exp-entry reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Ноябрь 2021 — н. в.</div>
+          <div class="exp-company">PRODANO</div>
+          <div class="exp-role">Operations & Quality Specialist<br>Sales Support</div>
+          <div class="exp-badge">4 года 7 месяцев</div>
+        </div>
+        <div class="exp-content">
+          <ul>
+            <li><span class="num">01</span><span>Вела одновременно до <strong>5 активных проектов</strong> в сегментах инвестиций, психологии, крипты и digital — без потери качества и SLA по каждому направлению</span></li>
+            <li><span class="num">02</span><span>Обрабатывала до <strong>60–70 клиентских диалогов в день</strong>, сопровождала до <strong>250 клиентов</strong> в рамках одного проекта в режиме high-load</span></li>
+            <li><span class="num">03</span><span>Разработала <strong>стандарты контроля качества</strong> коммуникации менеджеров, внедрила систему регулярных QC-разборов с измеримой обратной связью</span></li>
+            <li><span class="num">04</span><span>Инициировала и провела обучение по эффективной текстовой коммуникации → <strong>рост конверсионных показателей команды</strong></span></li>
+            <li><span class="num">05</span><span>Интегрировала Claude и ChatGPT в ежедневные операционные процессы: анализ диалогов, подготовка отчётов, автоматизация рутины</span></li>
+            <li><span class="num">06</span><span>Координировала процессы между командой и руководством, контролировала выполнение планов и KPI-показателей</span></li>
+          </ul>
+          <div class="exp-tools-wrap">
+            <span class="tool-chip">AmoCRM</span>
+            <span class="tool-chip">Excel</span>
+            <span class="tool-chip">Google Sheets</span>
+            <span class="tool-chip">Claude AI</span>
+            <span class="tool-chip">ChatGPT</span>
+            <span class="tool-chip">PowerPoint</span>
+            <span class="tool-chip">Figma</span>
+            <span class="tool-chip">Photoshop</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-entry reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Апрель — Октябрь 2021</div>
+          <div class="exp-company">Whoosh</div>
+          <div class="exp-role">Специалист службы поддержки пользователей</div>
+          <div class="exp-badge">7 месяцев</div>
+        </div>
+        <div class="exp-content">
+          <ul>
+            <li><span class="num">01</span><span>Решение входящих обращений пользователей кикшеринга в high-load режиме — оперативная отработка технических сбоев</span></li>
+            <li><span class="num">02</span><span>Кросс-командное взаимодействие по улучшению пользовательского опыта и качества сервиса</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-entry reveal">
+        <div class="exp-meta">
+          <div class="exp-period">Январь — Май 2021</div>
+          <div class="exp-company">АО Танаис</div>
+          <div class="exp-role">Менеджер клиентского сервиса</div>
+          <div class="exp-badge">5 месяцев</div>
+        </div>
+        <div class="exp-content">
+          <ul>
+            <li><span class="num">01</span><span>Сопровождение клиентов на всех этапах логистического процесса, работа с документацией</span></li>
+            <li><span class="num">02</span><span>Контроль клиентских запросов и статусов, поддержание качества коммуникации</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CASES -->
+<section id="cases">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-index">04 —</div>
+        <h2 class="section-title">Ключевые кейсы</h2>
+      </div>
+      <div class="section-sub">Cases</div>
+    </div>
+
+    <div class="cases-grid reveal">
+      <div class="case-card">
+        <div class="case-n">01</div>
+        <div class="case-title">Система QC для отдела продаж</div>
+        <div class="case-section">
+          <div class="case-section-label" style="color:var(--text3);">Задача</div>
+          <div class="case-section-text">Нет стандартов оценки менеджеров, конверсия нестабильна, качество коммуникации не контролируется</div>
+        </div>
+        <div class="case-section">
+          <div class="case-section-label" style="color:var(--gold3);">Решение</div>
+          <div class="case-section-text">Разработала чек-листы, ввела регулярные QC-разборы, запустила обучение по текстовой коммуникации</div>
+        </div>
+        <div class="case-result-box">
+          <div class="case-result-label">Результат</div>
+          <div class="case-result-text">↑ Конверсия команды · Единые стандарты по всем проектам · Управляемое качество</div>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-n">02</div>
+        <div class="case-title">AI-интеграция в операционные процессы</div>
+        <div class="case-section">
+          <div class="case-section-label" style="color:var(--text3);">Задача</div>
+          <div class="case-section-text">Рутинные задачи — отчётность, подготовка материалов, разборы диалогов — забирали критически много времени</div>
+        </div>
+        <div class="case-section">
+          <div class="case-section-label" style="color:var(--gold3);">Решение</div>
+          <div class="case-section-text">Внедрила Claude и ChatGPT для анализа диалогов, структурирования данных, автогенерации рабочих материалов</div>
+        </div>
+        <div class="case-result-box">
+          <div class="case-result-label">Результат</div>
+          <div class="case-result-text">↓ Время на отчётность · ↑ Скорость и качество операционных задач · Масштабируемость</div>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-n">03</div>
+        <div class="case-title">Мультипроектное ведение в high-load</div>
+        <div class="case-section">
+          <div class="case-section-label" style="color:var(--text3);">Задача</div>
+          <div class="case-section-text">Одновременная операционная поддержка 5 проектов с разными аудиториями, тематиками и SLA</div>
+        </div>
+        <div class="case-section">
+          <div class="case-section-label" style="color:var(--gold3);">Решение</div>
+          <div class="case-section-text">Система приоритизации, отдельные регламенты под каждый проект, единая CRM-структура контроля</div>
+        </div>
+        <div class="case-result-box">
+          <div class="case-result-label">Результат</div>
+          <div class="case-result-text">250+ клиентов / проект · 70 диалогов / день · Стабильное качество без потери скорости</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-index">05 —</div>
+        <h2 class="section-title">Образование</h2>
+      </div>
+      <div class="section-sub">Education</div>
+    </div>
+
+    <div class="edu-grid reveal">
+      <div class="edu-card">
+        <div class="edu-year-col">2026</div>
+        <div>
+          <div class="edu-inst">Международный Восточно-Европейский университет</div>
+          <div class="edu-spec">Графический дизайн · Среднее специальное</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year-col">2020</div>
+        <div>
+          <div class="edu-inst">АМУ при МГК им. Чайковского</div>
+          <div class="edu-spec">Фортепиано · Педагог и артист</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year-col">2022</div>
+        <div>
+          <div class="edu-inst">Яндекс Практикум</div>
+          <div class="edu-spec">Графический дизайн · Профессиональный курс</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year-col">ongoing</div>
+        <div>
+          <div class="edu-inst">Самообразование</div>
+          <div class="edu-spec">AI-инструменты · Испанский язык (A1→) · Операционный менеджмент</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<div id="contact-section">
+  <div class="contact-inner">
+    <div class="reveal">
+      <h2 class="contact-headline">Готова к<br><em>новым вызовам</em></h2>
+      <p class="contact-sub-text">Рассматриваю позиции Operations Manager, Quality Specialist, Sales Operations. Полная занятость — офис, удалённо или гибрид. Желаемый уровень: <strong style="color:var(--gold)">от 150 000 ₽</strong></p>
+    </div>
+
+    <ul class="contact-links-list reveal reveal-delay-2">
+      <li>
+        <a href="https://t.me/Marilitvinova11" target="_blank" class="contact-link-item">
+          <div>
+            <div class="contact-link-label">Telegram</div>
+            @Marilitvinova11
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="tel:+79853173643" class="contact-link-item">
+          <div>
+            <div class="contact-link-label">Телефон</div>
+            +7 (985) 317-36-43
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="mailto:mari.litvinova.01@bk.ru" class="contact-link-item">
+          <div>
+            <div class="contact-link-label">Email</div>
+            mari.litvinova.01@bk.ru
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+      </li>
+      <li>
+        <div class="contact-link-item" style="cursor:default;">
+          <div>
+            <div class="contact-link-label">Локация</div>
+            Москва · м. Молодёжная
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-copy">© 2026 Литвинова Мария Сергеевна · Все права защищены</div>
+  <div class="footer-mark">Operations & Quality Specialist</div>
+</footer>
+
+<script>
+// ── CUSTOM CURSOR ──
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursorRing');
+let mx = 0, my = 0, rx = 0, ry = 0;
+
+document.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cursor.style.left = mx + 'px';
+  cursor.style.top = my + 'px';
+});
+
+function animateRing() {
+  rx += (mx - rx) * 0.12;
+  ry += (my - ry) * 0.12;
+  ring.style.left = rx + 'px';
+  ring.style.top = ry + 'px';
+  requestAnimationFrame(animateRing);
+}
+animateRing();
+
+document.querySelectorAll('a, button, .metric, .case-card, .pillar, .skill-col').forEach(el => {
+  el.addEventListener('mouseenter', () => {
+    cursor.style.width = '16px'; cursor.style.height = '16px';
+    ring.style.width = '48px'; ring.style.height = '48px';
+    ring.style.borderColor = 'rgba(201,168,76,0.7)';
+  });
+  el.addEventListener('mouseleave', () => {
+    cursor.style.width = '8px'; cursor.style.height = '8px';
+    ring.style.width = '32px'; ring.style.height = '32px';
+    ring.style.borderColor = 'rgba(201,168,76,0.4)';
+  });
+});
+
+// ── SCROLL PROGRESS ──
+const bar = document.getElementById('progressBar');
+window.addEventListener('scroll', () => {
+  const p = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+  bar.style.transform = `scaleX(${p})`;
+}, { passive: true });
+
+// ── REVEAL ON SCROLL ──
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      // stagger children
+      const siblings = [...entry.target.parentElement.children].filter(c => c.classList.contains('reveal'));
+      siblings.forEach((el, i) => {
+        setTimeout(() => el.classList.add('up'), i * 90);
+      });
+      entry.target.classList.add('up');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ── ACTIVE NAV ──
+const sections = document.querySelectorAll('section[id], div[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+const navObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+    }
+  });
+}, { threshold: 0.35 });
+sections.forEach(s => navObs.observe(s));
+
+// ── SMOOTH SCROLL ──
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+  });
+});
+</script>
+</body>
+</html>
